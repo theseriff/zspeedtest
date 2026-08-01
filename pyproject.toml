@@ -38,13 +38,13 @@ zspeedtest = "zspeedtest.main:run"
 
 [dependency-groups]
 lint = [
-    "mypy==2.1.0",
-    "ruff==0.15.18",
+    "mypy==2.3.0",
+    "ruff==0.16.0",
     "bandit==1.9.4",
-    "zizmor==1.25.2",
-    "semgrep==1.167.0",
-    "codespell==2.4.2",
-    "ty==0.0.54",
+    "zizmor==1.28.0",
+    "semgrep==1.171.0",
+    "codespell==2.4.3",
+    "ty==0.0.63",
     # mypy extensions
     "mypy-extensions==1.1.0",
     "types-setuptools",
@@ -55,15 +55,15 @@ test = [
     "pytest-timeout>=2.4.0",
     "pytest-cov>=6.2.1",
     "covdefaults>=2.3.0",
-    "coverage[toml]==7.14.1",
+    "coverage[toml]==7.15.2",
 ]
-docs = ["zensical==0.0.45"]
+docs = ["zensical==0.0.51"]
 dev = [
     { include-group = "lint" },
     { include-group = "test" },
     { include-group = "docs" },
     "detect-secrets==1.5.0",
-    "prek==0.4.5",
+    "prek==0.4.11",
 ]
 
 [project.urls]
